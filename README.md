@@ -30,6 +30,10 @@ The main goal is to protect the battery, support safer operation, and help impro
 | Current | Monitors the current drawn from or supplied to the battery. |
 | Temperature | Monitors battery temperature to identify overheating or abnormal thermal conditions. |
 
+##block diagram
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d1f04370-9bf9-420f-8501-1559284882ae" />
+
+
 ## Working Principle
 
 1. The system receives measurements of battery voltage, current, and temperature from the corresponding sensing circuits.
